@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Memory-game/sw.js', { scope: '/Memory-game/' })})}
